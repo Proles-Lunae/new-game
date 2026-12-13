@@ -1,7 +1,7 @@
 # New Game – Startseite
 
 > [!summary] Spielidee in einem Absatz
-> _Worum geht es? Wer spielt wen, wo, und was macht das Spiel besonders?_
+> 3D-Roguelike mit harten Bossen. Der Held stirbt, wacht wieder auf und wird mit jedem Versuch stärker. Dabei deckt er Stück für Stück eine Geschichte auf.
 
 ## Bereiche
 - [[Story]] – Welt, Handlung, Lore
@@ -13,6 +13,6 @@
 - [[Entwicklungsregeln]] – Wie wir arbeiten (wird zur `CLAUDE.md`)
 
 ## Offene Fragen
-- [ ] Genre festlegen
+- [x] Genre festlegen – 3D-Roguelike mit harten Bossen
+- [x] Engine festlegen – Unity 6 + Blender
 - [ ] Zielplattform festlegen
-- [ ] Engine festlegen

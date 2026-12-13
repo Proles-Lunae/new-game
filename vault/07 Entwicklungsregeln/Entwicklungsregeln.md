@@ -5,20 +5,22 @@ Zurück zur [[Startseite]]
 > [!info] Aus dieser Notiz wird die `CLAUDE.md` im Repo erstellt.
 > Schreib hier hinein, wie am Spiel gearbeitet werden soll. Jede Regel kurz, eine pro Zeile.
 
-## Code
-- _z. B. Sprache und Stil, Benennung von Dateien und Variablen_
+## Antworten
+- Jede Änderung kurz erklären: was wurde gemacht und wie.
+- Alles nach Oberbegriffen sortieren: Story, Charaktere, Mechaniken, Grafik, Sound, Technik.
+- Kurz antworten, nur das Nötigste.
+- Sprache: Deutsch.
 
-## Arbeitsweise
-- _z. B. kleine Schritte, vor großen Änderungen erst fragen_
+## Code
+- Klassen und Methoden auf Englisch, Kommentare und Texte im Spiel auf Deutsch.
+- Ein Skript pro Aufgabe, im Ordner seines Oberbegriffs (`Assets/_Game/<Oberbegriff>/`).
 
 ## Git
-- _z. B. Branch-Namen, wann gepusht wird, Sprache der Commit-Nachrichten_
-
-## Tests und Bauen
-- _z. B. welcher Befehl testet, welcher baut_
+- Commit-Nachrichten auf Deutsch.
+- Binärdateien (Modelle, Texturen, Audio) laufen über Git LFS.
 
 ## Tabu
-- _Was soll auf keinen Fall passieren?_
+- Kein Nachbau eines bestehenden Spiels (Namen, Figuren, Grafik, Musik).
 
 ## Verwandt
 - [[Technik]]
