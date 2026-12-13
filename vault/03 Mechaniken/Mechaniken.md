@@ -10,6 +10,9 @@ Für jede Mechanik eine eigene Notiz anlegen, mit der Vorlage [[Vorlage Mechanik
 - Wie kommt der Spieler voran (Level, Erfahrung, Gegenstände)?
 - Wie kann man verlieren, wie gewinnen?
 
+## Mechaniken
+- [[Bewegung]] – Prototyp
+
 ## Kern-Spielschleife
 _Beispiel: Erkunden → Kämpfen → Belohnung → Verbessern → Erkunden_
 
